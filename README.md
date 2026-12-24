@@ -39,6 +39,7 @@
 * **[Moosend](https://moosend.com/)** – Easy-to-use marketing automation.
 * **[Drip](https://www.drip.com/)** – E-commerce focused email automation.
 * **[Mailjet](https://www.mailjet.com/)** – Collaborative email creation and workflows.
+* **[Nitrosend](https://nitrosend.com/)** – Email campaigns and automated flows run from an AI assistant over MCP.
 
 ## Email Copywriting & AI Tools
 
